@@ -1,0 +1,1 @@
+Mobs that appear in both versions of Goety.
